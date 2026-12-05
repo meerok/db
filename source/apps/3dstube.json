@@ -1,0 +1,15 @@
+{
+	"github": "meerok/3dstube",
+	"systems": [
+		"3DS"
+	],
+	"categories": [
+		"app",
+		"media"
+	],
+	"unique_ids": [
+		671063
+	],
+	"icon": "https://raw.githubusercontent.com/meerok/3dstube/main/resource/icon.png",
+	"image": "https://raw.githubusercontent.com/meerok/3dstube/main/resource/banner_legacy.png"
+}
